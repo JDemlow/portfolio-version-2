@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>James Demlow | Portfolio</title>
+    <!-- Normalize CSS Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+    <!-- Font Awesome Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300;400;900&family=Source+Sans+Pro:wght@300;400;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS STylesheet Link -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <!-- <div class="logo">
+        <img src="AVIAF_RESALE-AltIcon_300PPI.png" alt="" id="logo" />
+      </div> -->
+      <div>
+        <button class="nav-toggle" aria-label="toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+          <li class="nav__item">
+            <a href="#work" class="nav__link">My Work</a>
+          </li>
+          <li class="nav__item">
+            <a href="#services" class="nav__link">My Services</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">About Me</a>
+          </li>
+          <li class="nav__item">
+            <a
+              href="https://drive.google.com/file/d/1bBaXF9sd5vSJ_7_Gdl41WxmBTGJRT6c9/view?usp=sharing"
+              class="nav__link"
+              target="_blank"
+              >Resume</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Introduction -->
+    <section class="intro" id="home">
+      <h1 class="section__title section__title--intro">
+        Hi, I'm <strong>James Demlow</strong>
+      </h1>
+      <p class="section__subtitle section__subtitle--intro">front-end dev</p>
+      <img
+        src="restaurant.jpeg"
+        alt="a picture of james smiling"
+        id="restaurant"
+      />
+    </section>
+
+    <!-- My Services -->
+    <section class="my-services" id="services">
+      <h2 class="section__title section__title--services">What I do</h2>
+      <div class="services">
+        <div class="service">
+          <h3>HTML + CSS + JavaScript</h3>
+          <p>
+            My goal with any project is to use semantic HTML to add meaning and
+            accessibility to your site. I am able to create beautiful and
+            vibrant web pages by using CSS frameworks such as Tailwind,
+            Bootstrap, and CSS pre-processors such as Sass. I then use
+            JavaScript to create an interactive and engaging experience for your
+            site users. This trifecta is the core of any great website for
+            businesses, and the foundation for how your users experience your
+            presence on the web.
+          </p>
+        </div>
+        <!-- close service -->
+        <div class="service">
+          <h3>Responsive Web Design</h3>
+          <p>
+            Modern web design should be completely responsive. That's to say
+            that your site will appear fantastic on desktop, tablet, mobile, and
+            any other screen you can think of. By incorporating Flexbox and Grid
+            as part of your site creation, you can be sure that users everywhere
+            and at every screen size will have the experience you want and see
+            everything you have to offer them.
+          </p>
+        </div>
+        <!-- close service -->
+        <div class="service">
+          <h3>Search Engine Optimization</h3>
+          <p>
+            It's always a major priority of mine that users are able to find
+            your site quickly and easily. SEO is a critical part of any site,
+            and yours should be no exception. Making sure your site loads
+            quickly, utilizing tools to ensure responsiveness, adding meta tags,
+            controlling image size, and so much more goes into making your site
+            show up when users search for you. I will always make sure your site
+            is optimized prior to delivery.
+          </p>
+        </div>
+        <!-- close service -->
+      </div>
+      <!-- close services -->
+      <a href="#work" class="btn">My Work</a>
+    </section>
+
+    <!-- About Me -->
+
+    <section class="about-me" id="about">
+      <h2 class="section__title section__title--about">Who I am</h2>
+      <p class="section__subtitle section__subtitle--about">
+        Denver based developer
+      </p>
+      <div class="about-me__body">
+        <p>
+          I'm a front-end web developer who has freelanced in Colorado and
+          helped my clients create a strong presence online. By allowing them to
+          be discovered by new customers, this helps them grow their business by
+          increasing who can see them on the web.
+        </p>
+        <p>
+          In addition to my work as a software engineer, I have played the drums
+          professionally for over 15 years and taught privately for over 12. I'm
+          passionate about learning foreign languages such as Spanish and
+          French, as well as spending time learning chess theory. I love the
+          outdoors and I love meetups where I can connect with new people and
+          get to know them.
+        </p>
+        <p>
+          If you are looking for someone who can make your ideas come to life on
+          the web, then look no further.
+        </p>
+        <p class="quote">
+          "James was amazing to work with. I wasn't sure where to start with our
+          existing simple website, and he explained everything clearly. He
+          quickly built us a website that is stunning, and we can't thank him
+          enough. He went the extra mile to be sure everything was perfect.
+          Highly recommend!"
+        </p>
+        <a href="https://cohentrial.com/" target="_blank" class="quote-person"
+          >- Katelyn Bowles, Practice Manager</a
+        >
+        <p class="quote">
+          "James was great to work with! He listened to my concept about what I
+          wanted in a website and delivered. I couldn't be more pleased with the
+          outcome. James was very thorough and communicated what he was doing
+          every step of the way. Very professional and even finished before the
+          date promised!"
+        </p>
+        <a
+          href="https://electrolysisdenver.com/"
+          target="_blank"
+          class="quote-person"
+          >- Amy, Denver Elecrolysis Studio</a
+        >
+        <p class="quote">
+          "James was incredible to work with. The main things that I look for in
+          a partnership are quality work, communication and timeliness. James
+          provided all of it. It was not only a pleasure to work with him, but
+          he also provided tons of education on next steps and different routes
+          we could take. I will be using him in the future and would recommend
+          him to anyone else."
+        </p>
+        <span class="quote-person">- Andy, Mint Landscaping</span>
+        <p class="quote">
+          "James audited our website and discovered some major issues that we
+          had overlooked. He was thorough in his explanation, and described how
+          the issues that he found would affect our SEO, and gave us some clear
+          suggestions on how to remedy them. Since taking his advice I was able
+          to get another page indexed by Google that I had been having trouble
+          with for months, and a number of our pages went up significantly in
+          search rankings."
+        </p>
+        <span class="quote-person">- Jason, Salt Lick Records</span>
+      </div>
+      <img
+        src="mountain.jpeg"
+        alt="a picture of james in front of mountains"
+        class="about-me__img"
+        id="mountain"
+      />
+    </section>
+    <!-- My Work -->
+    <section class="my-work" id="work">
+      <h2 class="section__title section__title--work">My work</h2>
+      <p class="section__subtitle section__subtitle--work">
+        A selection of my range of work
+      </p>
+      <div class="portfolio">
+        <!-- Portfolio Item 01 -->
+        <a href="minerva.html" class="portfolio__item" target="_blank"
+          ><img
+            src="minerva-thumb-01.png"
+            alt="a picture of my project"
+            class="portfolio__img"
+        /></a>
+        <!-- Portfolio Item 02 -->
+        <a href="vipassana.html" class="portfolio__item" target="_blank"
+          ><img
+            src="vipassana-thumb-resize.png"
+            alt="a picture of my project"
+            class="portfolio__img"
+        /></a>
+        <!-- Portfolio Item 03 -->
+        <a href="dogwalker.html" class="portfolio__item" target="_blank"
+          ><img
+            src="dog-walker-thumb01.png"
+            alt="a picture of my project"
+            class="portfolio__img"
+            target="blank"
+        /></a>
+
+        <!-- Portfolio Item 04 -->
+        <a href="fosterbrothers.html" class="portfolio__item" target="_blank"
+          ><img
+            src="foster-thumb-01.png"
+            alt="a picture of my project"
+            class="portfolio__img"
+        /></a>
+      </div>
+    </section>
+    <footer class="footer">
+      <!-- replace with personal email -->
+      <a href="mailto:jdemlowdev@gmail.com" class="footer__link"
+        >jdemlowdev@gmail.com</a
+      >
+      <ul class="social-list">
+        <li class="social-list__item">
+          <a
+            href="https://twitter.com/james_demlow"
+            class="social-list__link"
+            target="_blank"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+        </li>
+        <li class="social-list__item">
+          <a
+            href="https://github.com/JDemlow"
+            class="social-list__link"
+            target="_blank"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+        </li>
+        <li class="social-list__item">
+          <a
+            href="https://www.linkedin.com/in/jamesdemlow/"
+            class="social-list__link"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+        </li>
+        <li class="social-list__item">
+          <a
+            href="https://codepen.io/JDemlow"
+            class="social-list__link"
+            target="_blank"
+            ><i class="fa-brands fa-codepen"></i
+          ></a>
+        </li>
+      </ul>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
